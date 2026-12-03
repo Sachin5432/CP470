@@ -28,6 +28,7 @@ import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
+import java.net.URLEncoder;
 
 public class WeatherForecast extends AppCompatActivity {
 
@@ -43,7 +44,11 @@ public class WeatherForecast extends AppCompatActivity {
 
     private static final String[] CITIES = {
             "Ottawa", "Toronto", "Montreal", "Vancouver", "Calgary",
-            "Edmonton", "Quebec", "Winnipeg", "Halifax", "Victoria"
+            "Edmonton", "Quebec", "Winnipeg", "Halifax", "Victoria",
+            "St. John's", "Regina", "Saskatoon", "Charlottetown", "Fredericton",
+            "Saint John", "Moncton", "Kelowna", "Barrie", "Sherbrooke",
+            "Kingston", "Sudbury", "Thunder Bay", "Windsor", "Niagara Falls",
+            "Yellowknife", "Whitehorse", "Iqaluit"
     };
 
     private ForecastQuery activeTask;
@@ -131,8 +136,9 @@ public class WeatherForecast extends AppCompatActivity {
             String iconName = null;
 
             try {
-                String urlString = "http://api.openweathermap.org/data/2.5/weather?q="
-                        + city + ",ca&APPID=" + API_KEY + "&mode=xml&units=metric";
+                String encodedCity = URLEncoder.encode(city, "UTF-8");
+                String urlString = "https://api.openweathermap.org/data/2.5/weather?q="
+                        + encodedCity + ",ca&APPID=" + API_KEY + "&mode=xml&units=metric";
                 URL url = new URL(urlString);
                 HttpURLConnection conn = (HttpURLConnection) url.openConnection();
                 conn.setReadTimeout(10000);
@@ -185,7 +191,7 @@ public class WeatherForecast extends AppCompatActivity {
                         }
                     } else {
                         Log.i(TAG, "Image " + imageFileName + " not found locally. Downloading from web...");
-                        String imageUrlStr = "http://openweathermap.org/img/w/" + imageFileName;
+                        String imageUrlStr = "https://openweathermap.org/img/w/" + imageFileName;
                         URL imageUrl = new URL(imageUrlStr);
                         HttpURLConnection imgConn = (HttpURLConnection) imageUrl.openConnection();
                         imgConn.connect();
