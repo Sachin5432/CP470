@@ -38,4 +38,12 @@
     <string name="fab_snackbar_message">Clic FAB ! Bienvenue dans TestToolbar.</string>
     <string name="about_toast_message">Version 1.0, par Sachin Purewal</string>
     <string name="new_message_hint">Nouveau message</string>
+
+    <!-- Weather Forecast strings -->
+    <string name="weather_forecast">Prévisions météo</string>
+    <string name="current_temp">Température actuelle : %s°C</string>
+    <string name="min_temp">Température min : %s°C</string>
+    <string name="max_temp">Température max : %s°C</string>
+    <string name="select_city">Sélectionner la ville :</string>
+    <string name="weather_image_desc">Icône météo</string>
 </resources>

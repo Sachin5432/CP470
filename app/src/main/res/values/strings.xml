@@ -37,4 +37,12 @@
     <string name="fab_snackbar_message">FAB clicked! Welcome to TestToolbar.</string>
     <string name="about_toast_message">Version 1.0, by Sachin Purewal</string>
     <string name="new_message_hint">New Message</string>
+
+    <!-- Weather Forecast strings -->
+    <string name="weather_forecast">Weather Forecast</string>
+    <string name="current_temp">Current Temp: %s°C</string>
+    <string name="min_temp">Min Temp: %s°C</string>
+    <string name="max_temp">Max Temp: %s°C</string>
+    <string name="select_city">Select City:</string>
+    <string name="weather_image_desc">Weather Icon</string>
 </resources>

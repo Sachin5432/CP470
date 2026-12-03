@@ -44,4 +44,18 @@ public class MainActivityFlowTest {
         onView(withId(R.id.imageButton))
                 .check(matches(isDisplayed()));
     }
+
+    @Test
+    public void testWeatherForecastButtonLaunchesWeatherForecastActivity() {
+        onView(withId(R.id.weatherForecastButton))
+                .check(matches(isDisplayed()))
+                .perform(click());
+
+        // Verify WeatherForecast activity is launched by checking citySpinner and weatherImageView visibility
+        onView(withId(R.id.citySpinner))
+                .check(matches(isDisplayed()));
+
+        onView(withId(R.id.weatherImageView))
+                .check(matches(isDisplayed()));
+    }
 }

@@ -41,4 +41,11 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/startChatButton" />
 
+    <Button
+        android:id="@+id/weatherForecastButton"
+        style="@style/CustomButtonStyle"
+        android:text="@string/weather_forecast"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/testToolbarButton" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>

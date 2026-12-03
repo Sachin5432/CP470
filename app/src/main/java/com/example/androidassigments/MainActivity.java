@@ -55,6 +55,15 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(intent);
             });
         }
+
+        Button weatherForecastButton = findViewById(R.id.weatherForecastButton);
+        if (weatherForecastButton != null) {
+            weatherForecastButton.setOnClickListener(v -> {
+                Log.i(ACTIVITY_NAME, "User clicked Weather Forecast");
+                Intent intent = new Intent(MainActivity.this, WeatherForecast.class);
+                startActivity(intent);
+            });
+        }
     }
 
     @Override
